@@ -1,6 +1,6 @@
 {
   "name": "@audital/mcp-server",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Minimal MCP stdio server exposing audital_check for Claude Code, Cursor and other MCP agents. Zero third-party dependencies.",
   "keywords": [
     "audital",
@@ -41,5 +41,6 @@
   },
   "scripts": {
     "test": "node --test tests/*.test.cjs"
-  }
+  },
+  "mcpName": "io.github.abibismail/audital-mcp-server"
 }

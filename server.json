@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.abibismail/audital-mcp-server",
+  "description": "Deterministic <1ms MCP guardrail gate, live post-action readback, and offline Ed25519 receipts.",
+  "repository": {
+    "url": "https://github.com/abibismail/audital-mcp-server",
+    "source": "github",
+    "id": "1488640542"
+  },
+  "version": "1.0.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@audital/mcp-server",
+      "version": "1.0.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "AUDITAL_API_KEY",
+          "description": "Audital API key (ak_...) from audital.ai",
+          "isRequired": true,
+          "format": "string",
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
