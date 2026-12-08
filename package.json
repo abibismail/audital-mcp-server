@@ -1,0 +1,45 @@
+{
+  "name": "@audital/mcp-server",
+  "version": "1.0.0",
+  "description": "Minimal MCP stdio server exposing audital_check for Claude Code, Cursor and other MCP agents. Zero third-party dependencies.",
+  "keywords": [
+    "audital",
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "claude-code",
+    "cursor",
+    "ai-agents"
+  ],
+  "homepage": "https://audital.ai/docs",
+  "bugs": {
+    "url": "https://audital.ai/contact"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abibismail/audital.git",
+    "directory": "packages/mcp-server"
+  },
+  "license": "MIT",
+  "author": "Audital",
+  "main": "./src/server.cjs",
+  "bin": {
+    "audital-mcp": "./bin/audital-mcp.cjs"
+  },
+  "files": [
+    "src",
+    "bin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@audital/sdk": "workspace:^"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.cjs"
+  }
+}
